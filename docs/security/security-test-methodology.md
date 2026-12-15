@@ -1,6 +1,7 @@
 # Mobile Security Testing — Method, Tools and Evidence
 
-**Project:** Top 10 Pocket Guide (`com.example.top_10_app`)
+**Project:** Top 10 Pocket Guide (`com.example.top_10_app` at time of test; now `org.owasp.top10app`)
+> **Historical record.** The commands below use the placeholder ID `com.example.top_10_app` that was in place on 2026-10-28. Substitute `org.owasp.top10app` when repeating them.
 **Document date:** 2026-10-28
 **Assessment run:** 2026-10-28 (verification of the 2026-10-23 assessment)
 **Platform:** Android (minSdk 24, targetSdk 36, API 37 emulator)

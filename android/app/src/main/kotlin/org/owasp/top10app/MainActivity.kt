@@ -1,4 +1,4 @@
-package com.example.top_10_app
+package org.owasp.top10app
 
 import android.content.Intent
 import android.provider.Settings

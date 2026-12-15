@@ -22,7 +22,7 @@ val missingKeystoreKeys = requiredKeystoreKeys.filter {
 val hasReleaseKeystore = keystoreFileExists && missingKeystoreKeys.isEmpty()
 
 android {
-    namespace = "com.example.top_10_app"
+    namespace = "org.owasp.top10app"
     compileSdk = flutter.compileSdkVersion
     ndkVersion = flutter.ndkVersion
 
@@ -33,7 +33,7 @@ android {
 
     defaultConfig {
         // TODO: Specify your own unique Application ID (https://developer.android.com/studio/build/application-id.html).
-        applicationId = "com.example.top_10_app"
+        applicationId = "org.owasp.top10app"
         // You can update the following values to match your application needs.
         // For more information, see: https://flutter.dev/to/review-gradle-config.
         minSdk = flutter.minSdkVersion

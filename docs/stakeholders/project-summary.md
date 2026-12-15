@@ -4,7 +4,7 @@
 
 **Prepared:** 22 October 2026  
 **Status:** Working draft. Content is not yet reviewed and the app is not ready for public release.  
-**Name:** OWASP Top 10 Pocket Guide (the application ID `com.example.top_10_app` is a placeholder).
+**Name:** OWASP Top 10 Pocket Guide (application ID `org.owasp.top10app`; the earlier placeholder `com.example.top_10_app` is retired).
 
 > **OWASP project:** The Pocket Guide is an OWASP project. Use of the OWASP name, logo and other marks is confirmed. The content remains a draft until SME review.
 
@@ -130,7 +130,7 @@ This is intentional. It makes it impossible to ship unreviewed security advice b
 | --- | --- | --- | --- |
 | R1 | No SME sign-off on 60 risks | Content cannot be promoted to final; no release build | Review packet ready in `docs/sme-review/`; reviewers not yet named |
 | R2 | OWASP name and logo permission | Branding and store listing could be challenged | Confirmed |
-| R3 | Package ID is a placeholder | Changing `com.example.top_10_app` later breaks upgrades and store identity | Decide before any public build |
+| R3 | Package ID awaiting OWASP and Play account confirmation | Changing `org.owasp.top10app` later breaks upgrades and store identity | Chosen as `org.owasp.top10app`; confirm before any public build |
 | R4 | Release signing uses the Android debug key | Build cannot be distributed through a store | Needs a release keystore and an owner |
 | R5 | LLM 2026 citations point to the edition landing page | Reviewers cannot check page-level references on the web yet | Category pages not yet published by OWASP; page ranges from the official PDF are cited |
 | R6 | Content ages as OWASP publishes new editions | App becomes misleading over time | Propose a named content owner and a twice-yearly review |

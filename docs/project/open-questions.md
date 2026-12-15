@@ -9,7 +9,7 @@ names what it blocks, so the documents can be finished field by field.
 
 | ID | Question | Why it matters | Blocks | Owner | Status |
 | --- | --- | --- | --- | --- | --- |
-| L1 | Which licence for the source code — keep GPL-3.0, move to Apache-2.0, or another OSI licence? | OWASP projects conventionally use a permissive licence; copyleft can deter corporate reuse and affects whether the code can be combined with other OWASP tooling | `LICENSE`, OWASP page licence field, store listing, all public docs | Project leader | Open |
+| L1 | Which licence for the source code — keep GPL-3.0, move to Apache-2.0, or another OSI licence? | OWASP projects conventionally use a permissive licence; copyleft can deter corporate reuse and affects whether the code can be combined with other OWASP tooling | `LICENSE`, OWASP page licence field, store listing, all public docs | Project leader | Decided — GPL-3.0 kept; relicensing later is possible only with all copyright holders' consent, so keep contributor terms in mind |
 | L2 | Are all six bundled editions licensed CC BY-SA 4.0, and may their content be redistributed? | Attribution and share-alike are conditions of shipping the content | Content final | Project leader + content co-leader | Decided — all six editions are CC BY-SA 4.0; attribution carried in the bundle |
 | L3 | What licence covers the documentation and the SME review packet? | Docs are currently unlicensed by default, which is ambiguous for contributors | Repository hygiene, OWASP page | Project leader | Open |
 | L4 | Are all third-party notices complete (Flutter, Dart packages, bundled content)? | Attribution is a licence condition for CC BY-SA material | Release | Engineering co-leader | In progress — bundle attribution exists; NOTICES review pending |
@@ -19,7 +19,7 @@ names what it blocks, so the documents can be finished field by field.
 | ID | Question | Why it matters | Blocks | Owner | Status |
 | --- | --- | --- | --- | --- | --- |
 | N1 | Is "OWASP Top 10 Pocket Guide" acceptable, and does it require Foundation approval? | Uses the OWASP mark; a fallback neutral name is needed if not granted | Project page title, app label, store listing, repository name | Project leader + OWASP | Resolved — name confirmed |
-| N2 | Which reverse-DNS package ID replaces `com.example.top_10_app`? | Changing it later breaks upgrades and store identity | Release candidate and every build thereafter | Project leader | Open |
+| N2 | Which reverse-DNS package ID replaces `com.example.top_10_app`? | Changing it later breaks upgrades and store identity | Release candidate and every build thereafter | Project leader | Decided — `org.owasp.top10app` (Gradle `namespace` and `applicationId` and `MainActivity` updated; the GitHub-based alternative was the fallback). Any build made before this change is a different app and must not be upgraded over. |
 | N3 | May the OWASP logo and launcher icon be used? | Use is confirmed for the project | Store listing, app icon, About screen | OWASP | Resolved — permission confirmed |
 
 ## OWASP process

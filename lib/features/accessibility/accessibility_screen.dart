@@ -130,7 +130,7 @@ class AccessibilityScreen extends ConsumerWidget {
                       ScaffoldMessenger.of(context).showSnackBar(
                         const SnackBar(
                           content: Text(
-                            'Could not open Android accessibility settings.',
+                            'Could not open accessibility settings on this device.',
                           ),
                         ),
                       );

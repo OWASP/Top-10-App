@@ -3,6 +3,7 @@
 **Date:** 2026-10-23
 **Platform:** Android (minSdk 24, targetSdk 36)
 **Version:** 1.0.0, bundle `2026.10.5-draft`
+> **Historical record.** This assessment was run against the placeholder package `com.example.top_10_app` and version 1.0.0. The current build is `org.owasp.top10app` version 0.1.0; re-run the assessment against the final release build (release gate 4).
 **Package:** `com.example.top_10_app` (placeholder)
 **Analyst:** Claude Code
 **Mode:** `offline` static analysis of local build artifacts + `authorized-active` dynamic checks on the project's own emulator (`Medium_Phone_API_37.0`). No third-party targets were touched.

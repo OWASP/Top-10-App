@@ -12,7 +12,7 @@ Android phone is implemented and tested. Android tablet layouts and iOS are on t
 after the first release; the codebase is Flutter, so iOS is a port rather than a rewrite.
 
 > **Status: draft.** All 60 risks are awaiting SME review and the bundle is
-> gated as draft in the UI. The application ID is still pending confirmation.
+> gated as draft in the UI. Application ID is `org.owasp.top10app` (version 0.1.0 beta).
 
 ## Why this app exists
 

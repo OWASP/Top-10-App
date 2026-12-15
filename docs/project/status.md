@@ -8,10 +8,10 @@
 | Field | Value |
 | --- | --- |
 | Public version | 0.1.0-draft (no public release yet) |
-| Build version | `1.0.0+1` (`pubspec.yaml`) — to be aligned before release |
+| Build version | `0.1.0+1` (`pubspec.yaml`); application ID `org.owasp.top10app` |
 | Content bundle | `2026.10.29-draft`, schema 1.0.0 |
 | Content reviewed | 0 of 60 risks signed off |
-| Platforms | Android phone (verified); tablet and iOS planned post-1.0 |
+| Platforms | Android phone (verified); iOS platform folder generated, not yet built (see `ios-handoff.md`); tablet planned post-1.0 |
 | Distribution | None yet — no store listing, no signing key |
 | Test suite | 34 tests, static analysis clean |
 | Security assessment | Complete; no open High findings (see [`../security/security-test-report.md`](../security/security-test-report.md)) |
@@ -29,7 +29,7 @@
 | SME review packet | Generated; awaiting reviewers |
 | Release build | Intentionally blocked until content is final and a signing key exists |
 | Store listing and privacy statement | Not started |
-| iOS | Not started |
+| iOS | Platform folder generated (`ios/`, bundle `org.owasp.top10app`); not built or run — needs macOS |
 | Tablet layouts | Not started |
 
 ## Licence
@@ -61,7 +61,7 @@ Phase durations are estimates; dates follow once the blocking decisions are made
 A 1.0 release requires all of the following. Any missing gate keeps the bundle in draft.
 
 1. Every risk has named reviewers and a review date; bundle `status` is `final`.
-2. Package ID and branding confirmed.
+2. Package ID `org.owasp.top10app` confirmed with OWASP and the Play account owner; branding confirmed.
 3. Release keystore generated, held by the organisation, and used by a build that fails
    without it.
 4. Security assessment re-run against the final release build with no open High findings.

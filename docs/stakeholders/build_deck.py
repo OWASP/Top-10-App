@@ -1201,7 +1201,7 @@ def slide_licensing(deck: Deck):
         ["Source code", "GPL-3.0; licence file in the repository", "Cleared"],
         ["Web, API, LLM, Agentic Skills, Agentic Applications and MCP content", "CC BY-SA 4.0; attribution stored per edition", "Cleared"],
         ["OWASP name and logo", "Permission confirmed", "CLEARED"],
-        ["Package ID", "com.example.top_10_app is a placeholder", "DECISION"],
+        ["Package ID", "org.owasp.top10app chosen; confirm with OWASP before public build", "DECISION"],
     ]
     styled = [rows[0]]
     status_colors = [
