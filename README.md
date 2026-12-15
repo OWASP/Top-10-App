@@ -67,7 +67,7 @@ dark-theme screenshots are in [`docs/stakeholders/screenshots/`](docs/stakeholde
 | Project leader | Bo Kaung |
 | Co-leader — content and review | Maryam Tehrani |
 | Co-leader — engineering and release | Marc Daniel Sevigny |
-| Co-leader — engineering and release | Russell Tait |
+| Co-leader — iOS | Russell Tait |
 
 ## Features
 
