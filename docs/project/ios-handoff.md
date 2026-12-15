@@ -1,7 +1,7 @@
 # iOS handoff — OWASP Top 10 Pocket Guide
 
 **Recorded:** 15 Dec 2026 · **Status:** iOS platform folder generated; **not built or run** (no macOS or Xcode on the machine that prepared it).
-**Owner:** Russell Tait, co-leader for iOS.
+**Owners:** Russell Tait (iOS lead) and Marc Daniel Sevigny (engineering and release; iOS).
 **Branch:** `iOS` (fast-forwarded from `main` at the same commit).
 
 ## What is already in place

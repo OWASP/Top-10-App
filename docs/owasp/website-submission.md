@@ -162,7 +162,7 @@ also carry classification and contact details; proposed values:
 | Project type | Tool / code, with documentation |
 | Classification | Incubator (proposed) |
 | Project leader | Bo Kaung |
-| Co-leaders | Maryam Tehrani (content and review); Marc Daniel Sevigny (engineering and release); Russell Tait (iOS) |
+| Co-leaders | Maryam Tehrani (content and review); Marc Daniel Sevigny (engineering and release; iOS); Russell Tait (iOS lead) |
 | Licence (code) | `[TBC]` — currently GPL-3.0; under review against OWASP expectations |
 | Licence (content) | CC BY-SA 4.0 for all six editions; attribution carried in the bundle |
 | Repository | `[TBC]` — currently a private working repository |
