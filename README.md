@@ -8,11 +8,15 @@ Offline study guide for six OWASP Top 10 lists: Web (2025), API Security (2023),
 Applications (2026), Agentic Skills (2026), Agentic Applications (2026) and MCP (2025).
 Web and API come first; the four AI-related editions are grouped together in the filters.
 
-Android phone is implemented and tested. Android tablet layouts and iOS are on the roadmap
-after the first release; the codebase is Flutter, so iOS is a port rather than a rewrite.
+Android phone is implemented and tested. The iOS platform folder is generated but not yet
+built or run (it needs macOS and Xcode); tablet layouts are on the roadmap after the first
+release. The codebase is Flutter, so iOS is a port rather than a rewrite. See
+[`docs/project/ios-handoff.md`](docs/project/ios-handoff.md).
 
-> **Status: draft.** All 60 risks are awaiting SME review and the bundle is
-> gated as draft in the UI. Application ID is `org.owasp.top10app` (version 0.1.0 beta).
+> **Status: draft beta.** All 60 risks are awaiting SME review and the bundle is
+> gated as draft in the UI. Application ID is `org.owasp.top10app`, version 0.1.0.
+> An older build with the placeholder ID `com.example.top_10_app` is a different app
+> and must be uninstalled before installing this one.
 
 ## Why this app exists
 
@@ -37,8 +41,9 @@ The app is built with four things in mind:
   review packet. Every risk uses the same structure — summary, real-world example,
   vulnerable and secure code, how to test, how to fix and the official citation — and the
   six editions are never blended.
-- **Accessibility.** TalkBack was verified on a device, WCAG 2.2 AA contrast is asserted by
-  tests, layouts are checked at 200% text and touch targets meet 48 dp. The app also
+- **Accessibility.** WCAG 2.2 AA contrast is asserted by tests, layouts are checked at 200%
+  text and touch targets meet 48 dp. TalkBack was checked on an emulator; a physical-device
+  re-check is a pre-release gate. The app also
   offers three text sizes that combine with the system font scale, high contrast, readable
   spacing and reduced motion; settings are saved locally.
 
@@ -115,6 +120,11 @@ local persistence. Content models and validation are plain Dart.
 Release builds require a signing keystore in `android/key.properties` and fail
 deliberately without one; see [`docs/project/resources.md`](docs/project/resources.md).
 
+**iOS** (not yet built): the `ios/` folder exists with bundle ID `org.owasp.top10app`.
+Building it needs macOS with Xcode; the steps are in
+[`docs/project/ios-handoff.md`](docs/project/ios-handoff.md). Do not add Android signing
+material to the iOS project.
+
 ## Project documents
 
 | Document | Purpose |
@@ -124,6 +134,7 @@ deliberately without one; see [`docs/project/resources.md`](docs/project/resourc
 | [`docs/project/metrics.md`](docs/project/metrics.md) | Success metrics measurable without telemetry |
 | [`docs/project/resources.md`](docs/project/resources.md) | Install, usage, troubleshooting, contributing |
 | [`docs/project/open-questions.md`](docs/project/open-questions.md) | Unresolved decisions with owners |
+| [`docs/project/ios-handoff.md`](docs/project/ios-handoff.md) | Steps to build and verify the iOS app on macOS |
 | [`docs/owasp/website-submission.md`](docs/owasp/website-submission.md) | Content prepared for the OWASP project page |
 | [`docs/security/security-test-report.md`](docs/security/security-test-report.md) | Security assessment, scope and limitations |
 | [`docs/stakeholders/project-summary.md`](docs/stakeholders/project-summary.md) | Stakeholder summary, quality evidence and decisions |
